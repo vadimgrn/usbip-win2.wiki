@@ -1,0 +1,19 @@
+# usbip-win2 wiki
+
+### List of devices known to work
+* USB 2.0/3.X flash drives
+* Webcams
+  * AVerMedia PW513
+  * Dell Alienware 17R3 builtin webcam
+  * Guillemot Deluxe Optical Glass
+* Headsets
+  * Microsoft LifeChat LX-6000
+  * Sennheiser ADAPT 160T USB-C II
+* Audio devices
+  * C-Media Electronics CM102-A+/102S+ Audio Controller
+  * UGREEN External Stereo Sound Adapter (ALC4040)
+* Peripherals
+  * Microsoft Wired Keyboard 600 (model 1576)
+  * Primax Electronics 0Y357C PMX-MMOCZUL [Dell Laser Mouse]
+* Misc. devices
+  * AUCTOPUS I-65 HD audio and video conference speaker pole
