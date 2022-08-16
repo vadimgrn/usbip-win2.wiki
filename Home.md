@@ -17,3 +17,6 @@
   * Primax Electronics 0Y357C PMX-MMOCZUL [Dell Laser Mouse]
 * Misc. devices
   * AUCTOPUS I-65 HD audio and video conference speaker pole
+  * AiM MSD Strada 1.2 Dash
+  * AiM SmartyCam GP 2.2 HD
+  * ECUMaster PMU-16.
