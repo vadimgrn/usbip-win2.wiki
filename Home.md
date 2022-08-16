@@ -19,4 +19,4 @@
   * AUCTOPUS I-65 HD audio and video conference speaker pole
   * AiM MSD Strada 1.2 Dash
   * AiM SmartyCam GP 2.2 HD
-  * ECUMaster PMU-16.
+  * ECUMaster PMU-16
