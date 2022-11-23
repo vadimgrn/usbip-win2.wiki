@@ -12,6 +12,7 @@
 * Audio devices
   * C-Media Electronics CM102-A+/102S+ Audio Controller
   * UGREEN External Stereo Sound Adapter (ALC4040)
+  * Anthem ARC Microphone
 * Peripherals
   * Microsoft Wired Keyboard 600 (model 1576)
   * Primax Electronics 0Y357C PMX-MMOCZUL [Dell Laser Mouse]
