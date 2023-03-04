@@ -1,6 +1,6 @@
 # usbip-win2 wiki
 
-### List of devices known to work
+### WDM driver: list of devices known to work
 * USB 2.0/3.X flash drives
 * Webcams
   * AVerMedia PW513
