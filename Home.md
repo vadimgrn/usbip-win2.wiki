@@ -1,5 +1,12 @@
 # usbip-win2 wiki
 
+### UDE driver: list of devices known to work
+* USB 2.0/3.X flash drives
+* Webcams
+  * AVerMedia PW513
+  * Dell Alienware 17R3 builtin webcam
+  * Guillemot Deluxe Optical Glass
+
 ### WDM driver: list of devices known to work
 * USB 2.0/3.X flash drives
 * Webcams
