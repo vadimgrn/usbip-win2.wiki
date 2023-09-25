@@ -2,13 +2,14 @@
 
 ### UDE driver: list of devices known to work
 * USB 2.0/3.X flash drives
-* iPhone 13 Pro (iOS 17.0.1)
 * Webcams
   * AVerMedia PW513
   * Dell Alienware 17R3 builtin webcam
   * Guillemot Deluxe Optical Glass
 * Audio devices
   * UGREEN External Stereo Sound Adapter (ALC4040)
+* Apple
+  * iPhone 13 Pro (iOS 17.0.1)
 
 ### WDM driver: list of devices known to work
 * USB 2.0/3.X flash drives
