@@ -2,6 +2,7 @@
 
 ### UDE driver: list of devices known to work
 * USB 2.0/3.X flash drives
+* iPhone 13 Pro (iOS 17.0.1)
 * Webcams
   * AVerMedia PW513
   * Dell Alienware 17R3 builtin webcam
