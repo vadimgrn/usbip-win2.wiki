@@ -7,7 +7,9 @@
   * Dell Alienware 17R3 builtin webcam
   * Guillemot Deluxe Optical Glass
 * Audio devices
+  * C-Media Electronics CM102-A+/102S+ Audio Controller
   * UGREEN External Stereo Sound Adapter (ALC4040)
+  * Koss CS300 USB Headphones
 * Apple
   * iPhone 13 Pro (iOS 17.0.1)
 * HID devices
