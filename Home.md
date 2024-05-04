@@ -12,10 +12,10 @@
   * Sennheiser ADAPT 160T USB-C II
   * Koss CS300
   * Huawei CM33
-  * Meizu Lifeme HA02 HiFi Audio Headphones Amplifier Pro
 * Audio devices
   * C-Media Electronics CM102-A+/102S+ Audio Controller
   * UGREEN External Stereo Sound Adapter (ALC4040)
+  * Meizu Lifeme HA02 HiFi Audio Headphones Amplifier Pro
 * Apple
   * iPhone 13 Pro (iOS 17.0.1)
 * HID devices
