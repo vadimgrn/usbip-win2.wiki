@@ -21,4 +21,6 @@
 * HID devices
   * 3DConnexion SpaceMouse Enterprise
   * Thrustmaster T150 Force Feedback
+* Misc.devices
+  * [Vive Ultimate Tracker USB Dongle](https://www.vive.com/us/accessory/vive-ultimate-tracker/)
 
