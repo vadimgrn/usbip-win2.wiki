@@ -18,6 +18,7 @@
   * Meizu Lifeme HA02 HiFi Audio Headphones Amplifier Pro
 * Apple
   * iPhone 13 Pro (iOS 17.0.1)
+  * iPhone 7
 * HID devices
   * 3DConnexion SpaceMouse Enterprise
   * Thrustmaster T150 Force Feedback
