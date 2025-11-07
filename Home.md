@@ -36,3 +36,6 @@
 
 ### Virtual Reality
 - [Vive Ultimate Tracker](https://www.vive.com/us/accessory/vive-ultimate-tracker/)
+
+### Miscellaneous devices
+- Brother Industries, Ltd : Card Reader Writer (04f9:2100)
