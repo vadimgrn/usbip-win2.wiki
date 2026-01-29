@@ -73,4 +73,4 @@ for i in range(100): # ReattachMaxAttempts
   * Press "Stop" or "Stop All" buttons in GUI
   * `usbip attach --remote <host> --bus-id <id> --stop` Stop attach attempts to this device 
   * `usbip attach --stop-all` Stop all active attach attempts
-* **Detach command has nothing to do with stopping connection attempts.** It requires a port number that you don't already have.
+* **Detach command has nothing to do with stopping attach attempts.** It requires a port number that you don't already have.
