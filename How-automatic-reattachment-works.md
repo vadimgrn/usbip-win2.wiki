@@ -1,9 +1,9 @@
 * Persistent devices will be attached each time the driver is loaded
   * They are marked in GUI as Auto
   * usbip.exe has following commands to manage persistent devices
-    * "usbip port --stash" Mark listed devices as persistent
-    * "usbip list --stashed" List persistent devices
-    * "usbip attach --stashed" Attach persistent devices
+    * `usbip port --stash` Mark listed devices as persistent
+    * `usbip list --stashed` List persistent devices
+    * `usbip attach --stashed` Attach persistent devices
 
 * You issues Attach command. If it is failed, the driver will try to attach the device in the background.
 * If attached device is disconnected (network error, etc.), the driver will try to reattach the device as well.
@@ -67,5 +67,5 @@ for i in range(100): # ReattachMaxAttempts
 * You can issue Attach command several times. If necessary, connection attempts will be restarted from scratch every time.
 * To stop attach attempts
   * Press "Stop" or "Stop All" buttons in GUI
-  * "usbip attach --remote <host> --bus-id <id> --stop" Stop attach attempts to this device 
-  * "usbip attach --stop-all" Stop all active attach attempts 
+  * `usbip attach --remote <host> --bus-id <id> --stop` Stop attach attempts to this device 
+  * `usbip attach --stop-all` Stop all active attach attempts 
