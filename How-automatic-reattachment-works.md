@@ -1,5 +1,5 @@
 * **Persistent devices will be attached each time the driver is loaded**
-  * They are marked in GUI as Auto
+  * They are marked as Auto in GUI
   * usbip.exe has following commands to manage persistent devices
     * `usbip port --stash` Mark listed devices as persistent
     * `usbip list --stashed` List persistent devices
