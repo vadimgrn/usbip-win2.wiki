@@ -1,11 +1,11 @@
-* Persistent devices will be attached each time the driver is loaded
+* **Persistent devices will be attached each time the driver is loaded**
   * They are marked in GUI as Auto
   * usbip.exe has following commands to manage persistent devices
     * `usbip port --stash` Mark listed devices as persistent
     * `usbip list --stashed` List persistent devices
     * `usbip attach --stashed` Attach persistent devices
 
-* If attach command fails, the driver will attempt to attach the device in the background.
+* **If attach command fails, the driver will attempt to attach the device in the background.**
 * If the attached device is disconnected (network error, etc.), the driver will also try to reattach it.
 * It will not reattach if the server returns USBIP_ERROR_ST_DEV_BUSY "Device busy (already exported)".
 * HLKM\SYSTEM\CurrentControlSet\Services\usbip2_ude\Parameters has several options that affect reattach algorithm
@@ -65,7 +65,7 @@ for i in range(100): # ReattachMaxAttempts
                         delay = max_delay
 ```
 * Attach command can be executed multiple times in a row. If necessary, the connection attempts will be restarted from scratch each time.
-* To stop attach attempts
+* **To stop attach attempts**
   * Press "Stop" or "Stop All" buttons in GUI
   * `usbip attach --remote <host> --bus-id <id> --stop` Stop attach attempts to this device 
   * `usbip attach --stop-all` Stop all active attach attempts
