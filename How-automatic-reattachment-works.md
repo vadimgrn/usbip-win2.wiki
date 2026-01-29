@@ -64,3 +64,8 @@ for i in range(100): # ReattachMaxAttempts
                 if delay > max_delay:
                         delay = max_delay
 ```
+* You can issue Attach command several times. If necessary, connection attempts will be restarted from scratch every time.
+* To stop attach attempts
+  * Press "Stop" or "Stop All" buttons in GUI
+  * "usbip attach --remote <host> --bus-id <id> --stop" Stop attach attempts to this device 
+  * "usbip attach --stop-all" Stop all active attach attempts 
