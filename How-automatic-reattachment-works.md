@@ -14,9 +14,9 @@
   * **ReattachMaxDelay**, default is 8*60 seconds. The delay will stop increasing if it exceeds this value.
   * **ReattachMaxAttempts**, default is 20. If the number of attempts exceeds this value, the driver will stop trying.
   * **Absolute limits** are set for these parameters in the driver
-    * **Minimum delay is one second**
-    * **Maximum delay is one hour**
-    * **The sum of all delays cannot exceed 72 hours**
+    * **Minimum delay** is one second
+    * **Maximum delay** is one hour
+    * **The sum of all delays** cannot exceed 72 hours
   * The default values ​​give you the following picture
 ```
 0, delay=30s, total=30s -> 0h, 0m, 30s
