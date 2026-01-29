@@ -16,7 +16,7 @@
   * **Absolute limits** are set for these parameters in the driver
     * **Minimum delay** is one second
     * **Maximum delay** is one hour
-    * **The sum of all delays** cannot exceed 72 hours
+    * **The sum of all delays** cannot exceed 72 hours. This limits the number of attach attempts.
   * The default values ​​give you the following picture
 ```
 0, delay=30s, total=30s -> 0h, 0m, 30s
