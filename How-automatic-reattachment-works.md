@@ -8,7 +8,7 @@
 * **If attach command fails, the driver will attempt to attach the device in the background.**
 * If the attached device is disconnected (network error, etc.), the driver will also try to reattach it.
 * It will not reattach if the server returns USBIP_ERROR_ST_DEV_BUSY "Device busy (already exported)".
-* HLKM\SYSTEM\CurrentControlSet\Services\usbip2_ude\Parameters has several options that affect reattach algorithm
+* HLKM\SYSTEM\CurrentControlSet\Services\usbip2_ude\**Parameters has several options that affect reattach algorithm**
   * ReattachFirstDelay, default is 30 seconds. The first reattach attempt will be after this delay.
   * Each new attempt will be after a delay that is 1.5 times longer than the previous one.
   * ReattachMaxDelay, default is 8*60 seconds. The delay will stop increasing if it exceeds this value.
@@ -64,7 +64,7 @@ for i in range(100): # ReattachMaxAttempts
                 if delay > max_delay:
                         delay = max_delay
 ```
-* Attach command can be executed multiple times in a row. If necessary, the connection attempts will be restarted from scratch each time.
+* **Attach command can be executed multiple times in a row.** If necessary, the connection attempts will be restarted from scratch each time.
 * **To stop attach attempts**
   * Press "Stop" or "Stop All" buttons in GUI
   * `usbip attach --remote <host> --bus-id <id> --stop` Stop attach attempts to this device 
