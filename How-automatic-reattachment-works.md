@@ -7,7 +7,6 @@
 
 * **If attach fails, the driver will attempt to attach the device in the background.**
 * If attached device is disconnected (network error, etc.), the driver will also try to reattach it.
-* **It will not reattach if the server returns USBIP_ERROR_ST_DEV_BUSY "Device busy (already exported)".** This restriction will be removed in the next release.
 * HLKM\SYSTEM\CurrentControlSet\Services\usbip2_ude\Parameters has **values that affect reattach algorithm**
   * **ReattachFirstDelay**, default is 30 seconds. The first reattach attempt will be after this delay. The first delay after disconnection is always 30 seconds, you cannot change it.
   * Each new attempt will be after a delay that is 1.5 times longer than the previous one.
