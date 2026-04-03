@@ -1,12 +1,12 @@
-* **Persistent devices will be attached each time the driver is loaded**
+* Persistent devices will be attached each time the driver is loaded
   * They are marked as Auto in GUI
   * usbip.exe has following commands to manage persistent devices
     * `usbip port --stash` Mark listed devices as persistent
     * `usbip list --stashed` List persistent devices
     * `usbip attach --stashed` Attach persistent devices
 
-* **If attach fails, the driver will attempt to attach the device in the background.**
-* **If attached device is disconnected (network error, etc.), the driver will also try to reattach it.**
+* If attach fails, the driver will attempt to attach the device in the background.
+* If attached device is disconnected (network error, etc.), the driver will also try to reattach it.
 * HLKM\SYSTEM\CurrentControlSet\Services\usbip2_ude\Parameters has **values that affect reattach algorithm**
   * **ReattachFirstDelay**, default is 30 seconds. The first reattach attempt will be after this delay. The first delay after disconnection is always 30 seconds, you cannot change it.
   * Each new attempt will be after a delay that is 1.5 times longer than the previous one.
