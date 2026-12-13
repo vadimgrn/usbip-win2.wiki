@@ -1,6 +1,4 @@
-# usbip-win2 wiki
-
-## List of devices known to work
+## Known working devices
 
 ### Audio devices
 - Audio adapters
